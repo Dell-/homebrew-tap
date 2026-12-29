@@ -1,9 +1,9 @@
 class SimpleIde < Formula
   desc "Small, fast desktop IDE: a file tree, terminals and a text editor"
   homepage "https://github.com/Dell-/simpleide"
-  url "https://github.com/Dell-/simpleide/releases/download/v0.5.84/simple-ide-0.5.84-macos-aarch64.app.zip"
-  version "0.5.84"
-  sha256 "49cf5c0934fc6460e3aafd926f58a409ba192135c6a3fe755614c5d04fd087d6"
+  url "https://github.com/Dell-/simpleide/releases/download/v0.5.87/simple-ide-0.5.87-macos-aarch64.app.zip"
+  version "0.5.87"
+  sha256 "42f3e4df8102a6fed8d64f7f39971f54728880ec04be5f56e767b894552fe45e"
   license "Apache-2.0"
 
   depends_on arch: :arm64
